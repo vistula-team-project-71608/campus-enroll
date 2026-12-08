@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Enroll</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap brand"><span class="brand-mark" aria-hidden="true">CE</span> Campus Enroll</div>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">Course registration</h1>
+      <p>Browse courses, check seat availability, and manage student enrollments.</p>
+    </section>
+    <div class="dashboard">
+      <section class="panel catalog" aria-labelledby="catalog-title">
+        <h2 id="catalog-title">Course catalog</h2>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th scope="col">Course</th><th scope="col">Enrolled</th><th scope="col">Open seats</th></tr></thead>
+            <tbody id="catalog"><tr><td colspan="3">Loading courses…</td></tr></tbody>
+          </table>
+        </div>
+        <details><summary>View catalog SQL</summary><pre id="catalog-sql"></pre></details>
+      </section>
+      <section class="panel registration" aria-labelledby="registration-title">
+        <h2 id="registration-title">Manage enrollment</h2>
+        <form id="registration">
+          <label for="student">Student</label>
+          <select id="student" required disabled></select>
+          <label for="course">Course</label>
+          <select id="course" required disabled></select>
+          <div class="actions">
+            <button type="submit" value="enroll" disabled>Enroll</button>
+            <button type="submit" value="withdraw" class="secondary" disabled>Withdraw</button>
+          </div>
+        </form>
+        <p id="status" role="status" aria-live="polite"></p>
+      </section>
+      <section class="panel roster" aria-labelledby="roster-title">
+        <div class="roster-header">
+          <h2 id="roster-title">Course roster</h2>
+          <label for="roster-course">Displayed course <select id="roster-course" disabled></select></label>
+        </div>
+        <div class="table-scroll">
+          <table><thead><tr><th scope="col">Student</th><th scope="col">Email</th></tr></thead>
+            <tbody id="roster"><tr><td colspan="2">Loading roster…</td></tr></tbody>
+          </table>
+        </div>
+        <details><summary>View roster SQL</summary><pre id="roster-sql"></pre></details>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
