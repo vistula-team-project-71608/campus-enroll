@@ -46,4 +46,5 @@ To run `queries.sql` in a SQLite editor, open the database that the app creates,
 
 ## Team
 
+- [Artem Yuhai (72709)](https://github.com/vistula-team-project-72709)
 - [Kyrylo Yun (71608)](https://github.com/vistula-team-project-71608)
