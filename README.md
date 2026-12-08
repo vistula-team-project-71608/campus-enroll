@@ -42,3 +42,8 @@ The enrollment table connects students and courses through two foreign keys. Its
 | `static/` | Browser interface |
 
 To run `queries.sql` in a SQLite editor, open the database that the app creates, then run each SQL statement individually. The app binds to the local computer and uses a shared demo interface without user accounts.
+
+
+## Team
+
+- [Kyrylo Yun (71608)](https://github.com/vistula-team-project-71608)
